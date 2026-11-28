@@ -41,6 +41,7 @@ export interface DemoAccount {
 export interface DemoEntry {
   label: string
   url: string
+  intro?: string
   accounts: DemoAccount[]
 }
 
@@ -95,11 +96,12 @@ export const featured: FeaturedProject[] = [
   {
     id: 'maplemill',
     name: 'Maple & Mill',
-    kind: 'Wholesale trade platform',
+    kind: 'Furniture storefront and trade platform',
     summary:
-      "A furniture importer's wholesale business in one system: a catalogue and ordering portal for retail dealers, and a back office for stock, invoicing and freight.",
+      "A furniture importer's public storefront, where anyone can browse collections and get in touch. Approved dealers sign in to see prices and order at their own trade discount, and staff run stock, invoicing and freight from a back office on the same API.",
     built: [
-      'Two portals on one API, with separate user collections and auth for staff and dealers. Dealers place orders, staff approve them, and cost prices are hidden from sales staff.',
+      'A storefront open to everyone: collections by room, product pages with variants and sets, and search, with ordering unlocked once a dealer signs in.',
+      'Staff and dealers live in separate user collections with separate auth, so neither token works on the other side. Staff approve dealer orders, and cost prices are hidden from sales staff.',
       'Inventory with racks, inbound containers, cycle counts and a separate lifecycle for damaged stock. Every multi-document write runs inside a MongoDB transaction.',
       'Invoices, payments, credit memos and packing slips, all printable as styled PDFs.',
       'A catalogue of thousands of items that stays quick: one aggregation returns each page and its total count, hot stock totals are cached on the server, and uploads are converted to WebP with Sharp.',
@@ -107,16 +109,17 @@ export const featured: FeaturedProject[] = [
     stack: ['React', 'TypeScript', 'React Query', 'MobX', 'Node', 'MongoDB', 'Sharp'],
     host: 'maplemill.vercel.app',
     shots: [
+      { src: mmStorefront, caption: 'Storefront' },
       { src: mmDashboard, caption: 'Back office' },
-      { src: mmStorefront, caption: 'Dealer storefront' },
       { src: mmInvoices, caption: 'Invoices' },
       { src: mmInventory, caption: 'Inventory' },
     ],
     entries: [
       {
-        label: 'Dealer storefront',
-        url: 'https://maplemill.vercel.app/login',
-        accounts: [{ role: 'Dealer', email: 'dealer@maplemill.demo', note: 'Catalogue, cart, order history' }],
+        label: 'Storefront',
+        url: 'https://maplemill.vercel.app',
+        intro: 'Open to everyone. Sign in as a dealer to see prices and place orders.',
+        accounts: [{ role: 'Dealer', email: 'dealer@maplemill.demo', note: 'Trade pricing, cart, order history' }],
       },
       {
         label: 'Back office',

@@ -49,6 +49,7 @@ function Demo({ project }: { project: FeaturedProject }) {
               Open demo <FiArrowUpRight aria-hidden />
             </a>
           </div>
+          {entry.intro && <p className="demo-intro">{entry.intro}</p>}
           {entry.accounts.map((account) => (
             <div key={account.email} className="account" title={account.note}>
               <span className="account-role">{account.role}</span>

@@ -873,3 +873,10 @@ a {
   color: var(--accent);
   border-color: var(--accent);
 }
+
+.demo-intro {
+  margin: 0;
+  padding: 0 16px 12px;
+  font-size: 13.5px;
+  color: var(--body);
+}
