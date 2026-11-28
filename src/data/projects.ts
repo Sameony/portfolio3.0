@@ -12,6 +12,7 @@ import nlRoles from '../images/projects/northline/roles.webp'
 import dentalHome from '../images/projects/dental/home.webp'
 import constructionHome from '../images/projects/construction/home.webp'
 import dealershipAdmin from '../images/projects/dealership-saas/admin.webp'
+import carboysHome from '../images/projects/carboys/home.webp'
 import wellnessCover from '../images/projects/wellness-app/feature-graphic.webp'
 
 export interface Screenshot {
@@ -214,6 +215,16 @@ export const otherWork: OtherProject[] = [
     stack: ['React', 'TypeScript', 'Node', 'MongoDB'],
     link: 'https://liquid.tamarind.cloud',
     cover: dealershipAdmin,
+  },
+  {
+    id: 'carboys',
+    name: 'The Car Boys',
+    kind: 'Used car dealership, Canada',
+    description:
+      'Public website for a used car dealership in Mississauga. Live inventory with search and vehicle pages, finance applications, trade-in valuations, lead forms and a blog, all feeding the dealership\'s sales team.',
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind', 'MobX'],
+    link: 'https://www.thecarboys.ca',
+    cover: carboysHome,
   },
   {
     id: 'automotive-crm',
