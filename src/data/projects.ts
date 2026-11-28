@@ -228,7 +228,7 @@ export const otherWork: OtherProject[] = [
   {
     id: 'construction',
     name: 'Design Associates',
-    kind: 'Construction firm site and CMS',
+    kind: 'Architecture and design consultancy',
     description:
       'Next.js 15 site with separate desktop and mobile layouts, a careers portal with application tracking, and an admin panel whose uploads are converted with Sharp and FFmpeg.',
     stack: ['Next.js 15', 'Framer Motion', 'Node', 'FFmpeg'],

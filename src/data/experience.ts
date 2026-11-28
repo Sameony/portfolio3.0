@@ -18,7 +18,7 @@ export const experience: ExperienceEntry[] = [
     company: 'Part-time, alongside The IT Cart',
     role: 'Freelance Full-Stack Engineer',
     description:
-      'Built the systems behind Shelfwise, Maple & Mill and Northline for direct clients, plus a Next.js site and CMS for a construction firm.',
+      'Built the systems behind Shelfwise, Maple & Mill and Northline for direct clients, plus a Next.js site and CMS for an architecture and design consultancy.',
   },
   {
     period: 'Jan 2022 to Sep 2024',
