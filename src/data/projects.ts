@@ -9,6 +9,10 @@ import mmInventory from '../images/projects/maplemill/inventory.webp'
 import nlStaff from '../images/projects/northline/staff.webp'
 import nlSchedule from '../images/projects/northline/sms-schedule.webp'
 import nlRoles from '../images/projects/northline/roles.webp'
+import kProject from '../images/projects/kestrel/project.webp'
+import kAttendance from '../images/projects/kestrel/attendance.webp'
+import kTickets from '../images/projects/kestrel/tickets.webp'
+import kPortal from '../images/projects/kestrel/portal.webp'
 import dentalHome from '../images/projects/dental/home.webp'
 import constructionHome from '../images/projects/construction/home.webp'
 import dealershipAdmin from '../images/projects/dealership-saas/admin.webp'
@@ -162,6 +166,44 @@ export const featured: FeaturedProject[] = [
       },
     ],
     note: 'No texts leave the demo, and Vercel has no websockets, so live updates are polled instead.',
+  },
+  {
+    id: 'kestrel',
+    name: 'Kestrel',
+    kind: 'Agency operations and client portal',
+    summary:
+      'The internal platform a software agency runs on: clients, projects, tasks, support tickets and the team\'s hours. Clients get their own portal to follow their projects and raise tickets.',
+    built: [
+      'Clock in and out with a live timer, and a per-person attendance history that admins can filter and export to Excel.',
+      'Projects and tasks per client, with daily tasks that roll over each night if they are not finished.',
+      'Support tickets raised by clients from a separate portal with its own login, with replies from both sides and resolution times tracked.',
+      'Admin, manager and employee roles checked on the server: everyone outside admin only sees the projects, tasks and tickets assigned to them.',
+    ],
+    stack: ['React', 'TypeScript', 'MobX', 'Node', 'Express', 'MongoDB', 'node-cron'],
+    host: 'kestrel-studio-app.vercel.app',
+    shots: [
+      { src: kProject, caption: 'Project tasks' },
+      { src: kAttendance, caption: 'Attendance' },
+      { src: kTickets, caption: 'Tickets' },
+      { src: kPortal, caption: 'Client portal' },
+    ],
+    entries: [
+      {
+        label: 'Staff app',
+        url: 'https://kestrel-studio-app.vercel.app/login',
+        accounts: [
+          { role: 'Admin', email: 'admin@kestrel.demo', note: 'Everything, including staff, roles and the audit log' },
+          { role: 'Manager', email: 'manager@kestrel.demo', note: 'Projects, tasks, tickets and teams' },
+          { role: 'Employee', email: 'employee@kestrel.demo', note: 'Own tasks and tickets, clock in and out' },
+        ],
+      },
+      {
+        label: 'Client portal',
+        url: 'https://kestrel-clients.vercel.app/login',
+        accounts: [{ role: 'Client', email: 'client@kestrel.demo', note: 'Their projects and support tickets' }],
+      },
+    ],
+    note: 'Clocking in and out and moving tasks between statuses work. Everything else is read-only, and the data resets nightly.',
   },
 ]
 
