@@ -18,7 +18,7 @@ export function Hero() {
             <h1>I build the software that runs warehouses, dealerships and delivery fleets.</h1>
             <p className="hero-lede">
               Over four years of shipping React, Node and React Native products for clients in Canada, Australia and
-              India, from the database schema to the servers they run on. Three of them are live below, and you can
+              India, from the database schema to the servers they run on. Four of them are live below, and you can
               sign in to each one.
             </p>
             <div className="hero-actions">
