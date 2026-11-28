@@ -10,7 +10,7 @@ export function Experience() {
         </div>
         <div className="rows">
           {experience.map((entry) => (
-            <div key={entry.company} data-reveal>
+            <div key={entry.role} data-reveal>
               <span className="mono" style={{ color: 'var(--muted)', paddingTop: 4 }}>
                 {entry.period}
               </span>

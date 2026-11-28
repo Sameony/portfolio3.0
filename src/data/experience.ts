@@ -11,19 +11,20 @@ export const experience: ExperienceEntry[] = [
     company: 'The IT Cart',
     role: 'Lead Software Engineer',
     description:
-      'Led delivery on five client platforms, including the six-app delivery system running in Canada and Australia. Owned architecture, deployment and releases.',
+      'Led a team of 6 across client products, handling client calls, architecture, code review and deployment. Shipped the six-app delivery platform live in Canada and Australia and the AI wellness app.',
+  },
+  {
+    period: 'Jan 2022 to Sep 2024',
+    company: 'Part-time, alongside Nagarro',
+    role: 'Freelance Full-Stack Engineer',
+    description:
+      'Built the systems behind Shelfwise, Maple & Mill and Northline for direct clients, plus a Next.js site and CMS for a construction firm.',
   },
   {
     period: 'Jan 2022 to Sep 2024',
     company: 'Nagarro',
-    role: 'Software Engineer',
+    role: 'Engineer',
     description:
-      'Built logistics, inventory and CRM systems for enterprise clients, including an automotive CRM that ties together eight external APIs.',
-  },
-  {
-    period: '2021 to 2022',
-    company: 'Independent',
-    role: 'Developer and consultant',
-    description: "Built and rescued sites for direct clients. Cut one live site's load time from 38 seconds to 5.",
+      'Built an automotive CRM connected to Twilio, Gmail, Zoho Sign and vehicle data APIs, and React interfaces for internal generative AI tools.',
   },
 ]

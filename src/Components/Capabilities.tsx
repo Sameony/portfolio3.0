@@ -1,7 +1,7 @@
 const groups = [
   { label: 'Frontend', items: ['React', 'TypeScript', 'Next.js', 'React Native (Expo)', 'MobX, Zustand, Redux', 'Tailwind, Radix UI'] },
-  { label: 'Backend', items: ['Node and Express', 'MongoDB and Mongoose', 'REST API design', 'Socket.io', 'Bull and Redis queues', 'Role-based access control'] },
-  { label: 'Integrations', items: ['Stripe and Stripe Connect', 'Twilio SMS', 'Gmail OAuth, SendGrid', 'DocuSign, Zoho Sign', 'Google Maps', 'Claude API, RAG'] },
+  { label: 'Backend', items: ['Node and Express', 'MongoDB and Mongoose', 'REST API design', 'Socket.io', 'Scheduled jobs and webhooks', 'Role-based access control'] },
+  { label: 'Integrations', items: ['Stripe and Stripe Connect', 'Twilio SMS', 'Gmail API', 'Zoho Sign, AutoGrab', 'Google Maps', 'Claude API, RAG'] },
   { label: 'Infrastructure', items: ['AWS EC2, S3, CloudFront', 'Nginx and PM2', 'Vercel', 'MongoDB Atlas', 'App Store and Play releases', 'Domains and DNS'] },
 ]
 
