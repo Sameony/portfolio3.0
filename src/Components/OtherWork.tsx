@@ -27,9 +27,9 @@ export function OtherWork() {
                     style={project.coverPosition ? { objectPosition: project.coverPosition } : undefined}
                     loading="lazy" decoding="async" />
                 ) : (
-                  <div className="card-apps" aria-label="Apps in the platform">
-                    {project.apps?.map((app) => (
-                      <span key={app}>{app}</span>
+                  <div className="card-apps" aria-label={`${project.name} components`}>
+                    {project.panel?.map((item) => (
+                      <span key={item}>{item}</span>
                     ))}
                   </div>
                 )}

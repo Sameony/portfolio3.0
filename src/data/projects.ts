@@ -12,7 +12,6 @@ import nlRoles from '../images/projects/northline/roles.webp'
 import dentalHome from '../images/projects/dental/home.webp'
 import constructionHome from '../images/projects/construction/home.webp'
 import dealershipAdmin from '../images/projects/dealership-saas/admin.webp'
-import automotiveSms from '../images/projects/automotive-crm/sms.webp'
 import wellnessCover from '../images/projects/wellness-app/feature-graphic.webp'
 
 export interface Screenshot {
@@ -175,7 +174,7 @@ export interface OtherProject {
   linkNote?: string
   cover?: string
   coverPosition?: string
-  apps?: string[]
+  panel?: string[]
   gallery?: Screenshot[]
 }
 
@@ -187,7 +186,7 @@ export const otherWork: OtherProject[] = [
     description:
       'Customer, driver and merchant apps with an admin panel. Live GPS tracking over Socket.io, a lock so two drivers can never claim the same order, driver ID checks, and split payments through Stripe Connect.',
     stack: ['React Native', 'Expo', 'Node', 'Socket.io', 'Stripe Connect'],
-    apps: ['Customer app', 'Driver app', 'Merchant app', 'Merchant web', 'Admin panel', 'API and sockets'],
+    panel: ['Customer app', 'Driver app', 'Merchant app', 'Merchant web', 'Admin panel', 'API and sockets'],
   },
   {
     id: 'wellness',
@@ -224,7 +223,7 @@ export const otherWork: OtherProject[] = [
       'Lead pipeline for a car-buying business, connected to Twilio, the Gmail API, Zoho Sign, AutoGrab vehicle data and Google Sheets. A separate service runs the SMS and email drip sequences.',
     stack: ['React', 'Node', 'Twilio', 'Gmail API', 'Zoho Sign'],
     link: 'https://buythecar.com.au',
-    cover: automotiveSms,
+    panel: ['Twilio SMS', 'Gmail API', 'Zoho Sign', 'AutoGrab vehicle data', 'Google Sheets sync', 'Drip scheduler'],
   },
   {
     id: 'construction',
