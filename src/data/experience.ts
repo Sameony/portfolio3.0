@@ -14,8 +14,8 @@ export const experience: ExperienceEntry[] = [
       'Led a team of 6 across client products, handling client calls, architecture, code review and deployment. Shipped the six-app delivery platform live in Canada and Australia and the AI wellness app.',
   },
   {
-    period: 'Jan 2022 to Sep 2024',
-    company: 'Part-time, alongside Nagarro',
+    period: '2024 to 2026',
+    company: 'Part-time, alongside The IT Cart',
     role: 'Freelance Full-Stack Engineer',
     description:
       'Built the systems behind Shelfwise, Maple & Mill and Northline for direct clients, plus a Next.js site and CMS for a construction firm.',

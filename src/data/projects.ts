@@ -69,7 +69,7 @@ export const featured: FeaturedProject[] = [
     built: [
       'About 55 action-level permissions, like viewing cost prices or cancelling an order, that admins combine into roles. Checked against the database on every request, so a change applies immediately.',
       'Order lifecycle from quote to delivery, with payments, PDF invoices and status changes gated by permission.',
-      'Barcode inventory across warehouses and locations for a 9,000+ SKU catalogue, with moves, holds, damaged stock and CSV bulk import.',
+      'Barcode inventory across warehouses and locations for a 1,000+ product catalogue, with moves, holds, damaged stock and CSV bulk import.',
       'Delivery routes and appointments on a drag-and-drop calendar, plus sales dashboards that export to Excel and PDF.',
     ],
     stack: ['React', 'TypeScript', 'MobX', 'Node', 'Express', 'MongoDB', 'FullCalendar'],
