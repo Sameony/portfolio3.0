@@ -10,7 +10,7 @@ export function Nav() {
           <a href="#experience" className="hide-sm">
             Experience
           </a>
-          <a href="/Sameer_CV.pdf" target="_blank" rel="noreferrer" className="hide-sm">
+          <a href="/CV-2026-Sam.pdf" target="_blank" rel="noreferrer" className="hide-sm">
             CV
           </a>
           <a href="#contact" className="btn">

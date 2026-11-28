@@ -26,7 +26,7 @@ export function Contact() {
               <a href="https://github.com/Sameony" target="_blank" rel="noreferrer" className="link">
                 GitHub
               </a>
-              <a href="/Sameer_CV.pdf" target="_blank" rel="noreferrer" className="link">
+              <a href="/CV-2026-Sam.pdf" target="_blank" rel="noreferrer" className="link">
                 CV (PDF)
               </a>
               <a href="tel:+919717007881" className="link">

@@ -183,7 +183,7 @@ export const otherWork: OtherProject[] = [
   {
     id: 'delivery',
     name: 'On-demand delivery platform',
-    kind: 'Delivery, Canada and Australia',
+    kind: 'Delivery, Canada',
     description:
       'Customer, driver and merchant apps with an admin panel. Live GPS tracking over Socket.io, a lock so two drivers can never claim the same order, driver ID checks, and split payments through Stripe Connect.',
     stack: ['React Native', 'Expo', 'Node', 'Socket.io', 'Stripe Connect'],

@@ -2,7 +2,7 @@ import { FiArrowRight } from 'react-icons/fi'
 import { featured } from '../data/projects'
 
 const facts = [
-  { label: 'Experience', value: '4+ years' },
+  { label: 'Experience', value: '4.5+ years' },
   { label: 'Shipped', value: '10 production systems' },
   { label: 'Most recent', value: 'Lead Engineer, The IT Cart' },
   { label: 'Based in', value: 'Noida, India' },
@@ -17,7 +17,7 @@ export function Hero() {
             <p className="label">Full-stack engineer</p>
             <h1>I build the software that runs warehouses, dealerships and delivery fleets.</h1>
             <p className="hero-lede">
-              Four years of shipping React, Node and React Native products for clients in Canada, Australia and
+              Over four years of shipping React, Node and React Native products for clients in Canada, Australia and
               India, from the database schema to the servers they run on. Three of them are live below, and you can
               sign in to each one.
             </p>
@@ -25,7 +25,7 @@ export function Hero() {
               <a href="#work" className="btn btn-primary">
                 Try the live demos
               </a>
-              <a href="/Sameer_CV.pdf" target="_blank" rel="noreferrer" className="btn">
+              <a href="/CV-2026-Sam.pdf" target="_blank" rel="noreferrer" className="btn">
                 Download CV
               </a>
             </div>

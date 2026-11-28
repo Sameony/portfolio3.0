@@ -11,7 +11,7 @@ export const experience: ExperienceEntry[] = [
     company: 'The IT Cart',
     role: 'Lead Software Engineer',
     description:
-      'Led a team of 6 across client products, handling client calls, architecture, code review and deployment. Shipped the six-app delivery platform live in Canada and Australia and the AI wellness app.',
+      'Led a team of 6 across client products, handling client calls, architecture, code review and deployment. Shipped the six-app delivery platform live in Canada and the AI wellness app.',
   },
   {
     period: '2024 to 2026',
