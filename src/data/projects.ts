@@ -222,7 +222,6 @@ export const otherWork: OtherProject[] = [
     description:
       'Lead pipeline for a car-buying business, connected to Twilio, the Gmail API, Zoho Sign, AutoGrab vehicle data and Google Sheets. A separate service runs the SMS and email drip sequences.',
     stack: ['React', 'Node', 'Twilio', 'Gmail API', 'Zoho Sign'],
-    link: 'https://buythecar.com.au',
     panel: ['Twilio SMS', 'Gmail API', 'Zoho Sign', 'AutoGrab vehicle data', 'Google Sheets sync', 'Drip scheduler'],
   },
   {
