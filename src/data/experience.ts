@@ -7,24 +7,23 @@ export interface ExperienceEntry {
 
 export const experience: ExperienceEntry[] = [
   {
-    period: 'Sep 2024 — Aug 2026',
+    period: 'Sep 2024 to Aug 2026',
     company: 'The IT Cart',
     role: 'Lead Software Engineer',
     description:
-      'Now leading full product delivery across 5+ SaaS platforms — including a six-app logistics ecosystem live across two continents.',
+      'Led delivery on five client platforms, including the six-app delivery system running in Canada and Australia. Owned architecture, deployment and releases.',
   },
   {
-    period: 'Jan 2022 — Sep 2024',
+    period: 'Jan 2022 to Sep 2024',
     company: 'Nagarro',
     role: 'Software Engineer',
     description:
-      'Trusted at a global consultancy to ship enterprise systems — unifying eight third-party APIs into a single production-grade CRM.',
+      'Built logistics, inventory and CRM systems for enterprise clients, including an automotive CRM that ties together eight external APIs.',
   },
   {
-    period: '2021 — 2022',
+    period: '2021 to 2022',
     company: 'Independent',
-    role: 'Developer & Consultant',
-    description:
-      'Hired directly by clients to build and rescue products — once cutting a live site\'s load time from 38 seconds to 5.',
+    role: 'Developer and consultant',
+    description: "Built and rescued sites for direct clients. Cut one live site's load time from 38 seconds to 5.",
   },
 ]

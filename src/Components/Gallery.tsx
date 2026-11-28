@@ -9,15 +9,15 @@ interface GalleryProps {
 }
 
 const navButton: React.CSSProperties = {
-  background: 'rgba(233,228,217,0.08)',
-  border: '1px solid rgba(233,228,217,0.18)',
+  background: 'rgba(255,255,255,0.06)',
+  border: '1px solid rgba(255,255,255,0.16)',
   borderRadius: '999px',
   width: '44px',
   height: '44px',
   display: 'flex',
   alignItems: 'center',
   justifyContent: 'center',
-  color: 'var(--paper)',
+  color: '#fff',
   cursor: 'pointer',
   flexShrink: 0,
 }
@@ -47,7 +47,6 @@ export function Gallery({ title, shots, onClose }: GalleryProps) {
     }
   }, [])
 
-  // Warm the cache for the neighbours so paging feels instant.
   useEffect(() => {
     ;[shots[(index + 1) % count], shots[(index - 1 + count) % count]].forEach((shot) => {
       new Image().src = shot.src
@@ -66,7 +65,7 @@ export function Gallery({ title, shots, onClose }: GalleryProps) {
         position: 'fixed',
         inset: 0,
         zIndex: 100,
-        background: 'rgba(24,22,19,0.94)',
+        background: 'rgba(12,13,15,0.94)',
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
@@ -101,7 +100,7 @@ export function Gallery({ title, shots, onClose }: GalleryProps) {
             maxWidth: 'calc(100vw - 140px)',
             aspectRatio: '9/16',
             objectFit: 'contain',
-            borderRadius: '14px',
+            borderRadius: '12px',
             boxShadow: '0 24px 60px rgba(0,0,0,0.45)',
           }}
         />
@@ -112,7 +111,8 @@ export function Gallery({ title, shots, onClose }: GalleryProps) {
 
       <p
         onClick={(e) => e.stopPropagation()}
-        style={{ margin: 0, fontSize: '13px', letterSpacing: '0.06em', color: 'rgba(233,228,217,0.7)' }}
+        className="mono"
+        style={{ margin: 0, color: 'rgba(255,255,255,0.65)' }}
       >
         {String(index + 1).padStart(2, '0')} / {String(count).padStart(2, '0')} · {shot.caption}
       </p>

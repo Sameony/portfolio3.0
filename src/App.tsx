@@ -1,25 +1,25 @@
-import { usePointer } from './hooks/usePointer'
 import { Nav } from './Components/Nav'
 import { Hero } from './Components/Hero'
-import { Stats } from './Components/Stats'
 import { Work } from './Components/Work'
+import { OtherWork } from './Components/OtherWork'
 import { Experience } from './Components/Experience'
-import { Toolkit } from './Components/Toolkit'
+import { Capabilities } from './Components/Capabilities'
 import { Contact } from './Components/Contact'
 import { Footer } from './Components/Footer'
+import { useReveal } from './hooks/useReveal'
 
 function App() {
-  const pointer = usePointer()
+  useReveal()
 
   return (
     <>
       <Nav />
-      <main>
-        <Hero pointer={pointer} />
-        <Stats />
+      <main id="top">
+        <Hero />
         <Work />
+        <OtherWork />
         <Experience />
-        <Toolkit />
+        <Capabilities />
         <Contact />
       </main>
       <Footer />
